@@ -1,0 +1,12 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.asaadmahmood/kapture-video",
+  "title": "Kapture Video",
+  "description": "Local MCP server in the Kapture Mac app for recording, editing and exporting screen videos.",
+  "repository": {
+    "url": "https://github.com/asaadmahmood/kapture-video-mcp",
+    "source": "github"
+  },
+  "version": "1.11.9",
+  "websiteUrl": "https://kapture.video/help/mcp/"
+}
